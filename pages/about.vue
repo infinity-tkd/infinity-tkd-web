@@ -2,7 +2,7 @@
   <div class="min-h-screen bg-slate-50 font-sans selection:bg-prime selection:text-white">
 
     <!-- Hero Section -->
-    <div class="relative h-[50vh] md:h-[60vh] min-h-[400px] md:min-h-[500px] bg-slate-900 flex items-center justify-center overflow-hidden">
+    <div class="relative h-[50vh] md:h-[60vh] min-h-[400px] md:min-h-[500px] bg-slate-50 flex items-center justify-center overflow-hidden">
       <!-- Background & Overlay -->
       <div class="absolute inset-0 opacity-40 bg-[url('https://www.transparenttextures.com/patterns/shattered-island.png')]"></div>
       <div class="absolute inset-0 bg-gradient-to-b from-transparent via-slate-900/50 to-slate-900"></div>
@@ -164,7 +164,7 @@
                    <p class="text-sm">Loading Google Maps...</p>
                 </div>
                 <!-- Actual iframe would go here -->
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.7732296531955!2d104.91143831480795!3d11.55885899179374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109513b1931320d%3A0x2863641753457e7a!2sOlympic%20National%20Stadium!5e0!3m2!1sen!2skh!4v1684305884245!5m2!1sen!2skh" width="100%" height="100%" style="border:0; opacity: 0.6; filter: grayscale(100%) invert(90%) contrast(85%);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="absolute inset-0"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.7732296531955!2d104.91143831480795!3d11.55885899179374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109513b1931320d%3A0x2863641753457e7a!2sOlympic%20National%20Stadium!5e0!3m2!1sen!2skh!4v1684305884245!5m2!1sen!2skh" width="100%" height="100%" style="border:0; opacity: 0.6; filter: grayscale(100%) invert(90%) contrast(85%);" allowfullscreen="true" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="absolute inset-0"></iframe>
              </div>
           </div>
         </div>
@@ -222,7 +222,7 @@
                      <NuxtLink 
                         v-if="selectedMember.portfolioUrl" 
                         :to="selectedMember.portfolioUrl" 
-                        class="inline-flex w-full md:w-auto justify-center items-center gap-2 bg-slate-900 text-white px-8 py-4 md:py-3 rounded-xl md:rounded-full font-bold uppercase tracking-wider text-sm md:text-xs hover:bg-prime transition-colors shadow-lg shadow-slate-900/20"
+                        class="inline-flex w-full md:w-auto justify-center items-center gap-2 bg-prime text-white px-8 py-4 md:py-3 rounded-xl md:rounded-full font-bold uppercase tracking-wider text-sm md:text-xs hover:bg-slate-900 transition-colors shadow-lg shadow-prime/20"
                      >
                         <span>View Portfolio</span>
                         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>

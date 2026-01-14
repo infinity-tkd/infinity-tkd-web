@@ -2,7 +2,7 @@
   <div class="min-h-screen bg-slate-50 font-sans selection:bg-prime selection:text-white">
 
     <!-- Simple Header -->
-    <div class="pt-32 pb-12 bg-slate-900 text-white text-center rounded-b-[3rem] relative overflow-hidden">
+    <div class="pt-32 pb-12 bg-slate-50 text-slate-900 text-center rounded-b-[3rem] relative overflow-hidden">
        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
        <div class="container mx-auto px-6 relative z-10">
           <span class="text-prime font-bold uppercase tracking-widest text-xs mb-2 block">Our History</span>
@@ -21,16 +21,16 @@
                <span class="text-xs font-bold uppercase tracking-widest text-slate-400">Total Medals</span>
             </div>
             <div class="py-6 md:py-0">
-               <span class="block text-5xl md:text-6xl font-bold text-yellow-500 mb-2">{{ goldCount }}</span>
-               <span class="text-xs font-bold uppercase tracking-widest text-yellow-600/60">Gold</span>
+               <span class="block text-5xl md:text-6xl font-bold text-prime mb-2">{{ goldCount }}</span>
+               <span class="text-xs font-bold uppercase tracking-widest text-slate-400">Gold</span>
             </div>
             <div class="py-6 md:py-0">
                <span class="block text-5xl md:text-6xl font-bold text-slate-400 mb-2">{{ silverCount }}</span>
                <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Silver</span>
             </div>
             <div class="pt-6 md:pt-0">
-               <span class="block text-5xl md:text-6xl font-bold text-amber-700 mb-2">{{ bronzeCount }}</span>
-               <span class="text-xs font-bold uppercase tracking-widest text-amber-800/60">Bronze</span>
+               <span class="block text-5xl md:text-6xl font-bold text-slate-700 mb-2">{{ bronzeCount }}</span>
+               <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Bronze</span>
             </div>
          </div>
       </div>
@@ -54,7 +54,7 @@
             <!-- Medals -->
             <div class="shrink-0 flex gap-3">
                <div v-if="comp.medals.gold" class="flex flex-col items-center">
-                  <span class="text-xl font-bold text-yellow-500">{{ comp.medals.gold }}</span>
+                  <span class="text-xl font-bold text-prime">{{ comp.medals.gold }}</span>
                   <span class="text-[10px] uppercase text-slate-400">Gold</span>
                </div>
                <div v-if="comp.medals.silver" class="flex flex-col items-center">

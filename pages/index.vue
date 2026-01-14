@@ -17,6 +17,9 @@
         :bgImage="heroData.bgImage"
       />
 
+      <!-- Benefits / Why Join Section (New) -->
+      <BenefitsSection />
+
       <!-- Philosophy / About Section -->
       <FeatureSection 
         title="The Legacy of Infinite Power" 
@@ -43,8 +46,8 @@
       <CoachSection v-if="coaches" :coaches="coaches" />
 
       <!-- Cinematic Portfolio (Accordion) -->
-      <section class="py-24 bg-slate-900 text-white relative overflow-hidden">
-        <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] mix-blend-overlay"></div>
+      <section class="py-24 bg-slate-950 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]"></div>
         
         <!-- Header Redesign: Minimal & Centered -->
         <div class="container mx-auto px-6 relative z-10 mb-12 text-center">
@@ -178,10 +181,11 @@ const {
 } = useCms()
 
 // 1. Static/Mock Data (Instant Load)
-const heroData = ref(getHeroData())
-const programs = ref(getPrograms())
-const aboutData = ref(getAboutHighlight())
-const portfolioItems = ref(getPortfolioHighlights())
+// 1. Static/Mock Data (Re-reactive)
+const heroData = computed(() => getHeroData())
+const programs = computed(() => getPrograms())
+const aboutData = computed(() => getAboutHighlight())
+const portfolioItems = computed(() => getPortfolioHighlights())
 
 // 2. Dynamic Data (Reactive: Mock -> Live)
 // We use a computed property here so it updates automatically when 'allCoaches' updates in useCms

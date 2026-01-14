@@ -2,13 +2,13 @@
   <div class="min-h-screen bg-[#F8FAFC] font-sans selection:bg-prime selection:text-white">
     
     <!-- Cinematic Header -->
-    <div class="relative h-[45vh] min-h-[400px] bg-slate-900 flex items-center justify-center overflow-hidden">
+    <div class="relative h-[45vh] min-h-[400px] bg-slate-50 flex items-center justify-center overflow-hidden">
       <!-- Abstract Bg -->
       <div class="absolute inset-0 opacity-30 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
       <div class="absolute top-0 right-0 w-2/3 h-full bg-gradient-to-bl from-accent/20 via-transparent to-transparent"></div>
       
       <div class="relative z-10 text-center px-6 max-w-4xl mx-auto mt-10">
-        <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight font-accent animate-fade-in-up">Terms of Service</h1>
+        <h1 class="text-5xl md:text-7xl font-bold text-slate-900 mb-6 tracking-tight font-accent animate-fade-in-up">Terms of Service</h1>
         <p class="text-slate-400 text-lg md:text-xl font-light max-w-2xl mx-auto animate-fade-in-up delay-100">
           The principles that guide our dojang. <br class="hidden md:block" />
           Respect. Discipline. Honor.

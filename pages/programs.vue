@@ -44,7 +44,7 @@
             <div class="group relative">
                 <div class="absolute -inset-4 bg-slate-50 rounded-3xl transform -rotate-1 transition-transform group-hover:rotate-0"></div>
                 <div class="relative bg-white border border-slate-100 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300">
-                    <div class="w-16 h-16 bg-slate-900 rounded-2xl flex items-center justify-center mb-8 rotate-3">
+                    <div class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-8 rotate-3 text-prime">
                          <svg class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
                     </div>
                     <h3 class="text-3xl font-bold text-slate-900 mb-6 font-accent">Poomsae</h3>
@@ -108,7 +108,7 @@
     </div>
 
     <!-- The Infinity Advantage (Tech & Science) -->
-    <div class="py-24 bg-slate-900 text-white relative overflow-hidden">
+    <div class="py-24 bg-white text-slate-900 relative overflow-hidden">
         <!-- Decoration -->
         <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[100px] pointer-events-none"></div>
         <div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-prime/10 rounded-full blur-[100px] pointer-events-none"></div>
@@ -130,16 +130,16 @@
                 </div>
                 <!-- LMS -->
                 <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors group">
-                    <div class="w-12 h-12 rounded-xl bg-purple-500/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <svg class="w-6 h-6 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                    <div class="w-12 h-12 rounded-xl bg-prime/5 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6 text-prime" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
                     </div>
                     <h3 class="text-xl font-bold mb-3">LMS Integration</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">Access our visual library of curriculum from home. Never forget a form or technique with our Learning Management System.</p>
                 </div>
                 <!-- SMS -->
                 <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors group">
-                    <div class="w-12 h-12 rounded-xl bg-green-500/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <svg class="w-6 h-6 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
                     </div>
                     <h3 class="text-xl font-bold mb-3">Student Management</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">Track progress, attendance, and achievements in real-time. A professional ecosystem for professional development.</p>
@@ -212,7 +212,7 @@
     <!-- Pricing & Joining -->
     <div class="py-24 bg-white border-t border-slate-100">
         <div class="container mx-auto px-6 max-w-4xl">
-            <div class="bg-slate-900 rounded-3xl p-8 md:p-12 text-center text-white relative overflow-hidden shadow-2xl">
+            <div class="bg-slate-50 rounded-3xl p-8 md:p-12 text-center text-slate-900 relative overflow-hidden shadow-xl border border-slate-200">
                  <div class="absolute top-0 right-0 w-64 h-64 bg-prime/20 rounded-full blur-[80px] -translate-y-1/2 translate-x-1/2"></div>
                  
                  <div class="relative z-10">
@@ -220,10 +220,10 @@
                      <p class="text-slate-400 mb-8">Start your journey today. Simple, transparent pricing.</p>
                      
                      <div class="flex items-center justify-center gap-2 mb-2">
-                         <span class="text-6xl font-bold font-accent text-white">$25</span>
+                         <span class="text-6xl font-bold font-accent text-prime">$25</span>
                          <span class="text-xl text-slate-400 self-end mb-2">/ month</span>
                      </div>
-                     <p class="text-sm text-yellow-500 font-bold uppercase tracking-widest mb-8">*Requires one-time uniform purchase</p>
+                     <p class="text-sm text-accent font-bold uppercase tracking-widest mb-8">*Requires one-time uniform purchase</p>
 
                      <button class="bg-white text-slate-900 font-bold uppercase tracking-wide py-4 px-10 rounded-full hover:bg-prime hover:text-white transition-all transform hover:scale-105 shadow-lg hover:shadow-white/20">
                          Sign Up Now

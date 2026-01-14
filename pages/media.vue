@@ -52,7 +52,7 @@
             
             <!-- Horizontal Scroll / Grid for Mobile -->
             <div class="flex md:grid md:grid-cols-4 gap-4 md:gap-8 overflow-x-auto md:overflow-visible pb-4 md:pb-0 snap-x snap-mandatory px-4 md:px-0 -mx-4 md:mx-0 scrollbar-hide">
-                <div v-for="video in socialVideos" :key="video.id" class="relative group min-w-[160px] w-[45%] md:w-auto flex-shrink-0 aspect-[9/16] rounded-2xl overflow-hidden cursor-pointer shadow-lg bg-slate-900 border border-slate-800 snap-center">
+                <div v-for="video in socialVideos" :key="video.id" class="relative group min-w-[160px] w-[45%] md:w-auto flex-shrink-0 aspect-[9/16] rounded-2xl overflow-hidden cursor-pointer shadow-lg bg-dark border border-slate-800 snap-center">
                     <img :src="video.thumbnail" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700" alt="Social Thumb">
                     <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/90"></div>
                     
@@ -110,7 +110,7 @@
     </div>
 
     <!-- Photo Gallery -->
-    <div class="py-20 bg-slate-900 border-t border-slate-800">
+    <div class="py-20 bg-slate-950 border-t border-slate-900">
       <div class="container mx-auto px-4 md:px-6">
         
         <div class="text-center mb-12">

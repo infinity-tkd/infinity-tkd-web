@@ -52,7 +52,7 @@
                   <div><span class="block text-2xl font-bold text-slate-900">03</span><span class="text-[10px] uppercase tracking-widest text-slate-400">Bronze</span></div>
                </div>
 
-               <NuxtLink to="/achievements" class="group flex items-center gap-3 px-6 py-3 rounded-full bg-slate-900 text-white font-bold text-sm uppercase tracking-wider hover:bg-prime transition-all shadow-lg hover:shadow-prime/30">
+               <NuxtLink to="/achievements" class="group flex items-center gap-3 px-6 py-3 rounded-full bg-prime text-white font-bold text-sm uppercase tracking-wider hover:bg-slate-900 transition-all shadow-lg hover:shadow-prime/30">
                   Show All History
                   <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
                </NuxtLink>
@@ -66,7 +66,7 @@
              v-for="(comp, i) in competitions.slice(0, 3)" 
              :key="i" 
              @click="openDetail(comp, 'competition')"
-             class="group relative bg-slate-900 rounded-2xl overflow-hidden cursor-pointer hover:shadow-2xl hover:shadow-slate-900/20 transition-all duration-500 hover:-translate-y-1"
+             class="group relative bg-white border border-slate-100 rounded-2xl overflow-hidden cursor-pointer hover:shadow-2xl hover:shadow-prime/10 transition-all duration-500 hover:-translate-y-1"
            >
               <div class="flex flex-col md:flex-row h-auto md:h-56">
                  <!-- Image -->
@@ -78,13 +78,13 @@
                  <!-- Content -->
                  <div class="w-full md:w-2/3 p-4 md:p-8 flex flex-col justify-center relative">
                     <div class="absolute top-4 right-4 md:top-6 md:right-6 flex gap-2">
-                       <span v-if="comp.medals.gold" class="px-2 py-0.5 rounded-full bg-yellow-500/20 text-yellow-400 text-[10px] font-bold flex items-center gap-1 border border-yellow-500/10">
+                       <span v-if="comp.medals.gold" class="px-2 py-0.5 rounded-full bg-prime/10 text-prime text-[10px] font-bold flex items-center gap-1 border border-prime/5">
                           {{ comp.medals.gold }} Gold
                        </span>
                     </div>
 
                     <p class="text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1">{{ comp.date }} — {{ comp.event }}</p>
-                    <h3 class="text-lg md:text-2xl font-bold text-white mb-2 group-hover:text-yellow-400 transition-colors line-clamp-1 md:line-clamp-none">{{ comp.title }}</h3>
+                    <h3 class="text-lg md:text-2xl font-bold text-slate-900 mb-2 group-hover:text-prime transition-colors line-clamp-1 md:line-clamp-none">{{ comp.title }}</h3>
                     <p class="text-slate-400 text-xs line-clamp-2">Click to view full event details and gallery.</p>
                  </div>
               </div>
@@ -146,7 +146,7 @@
 
          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div v-for="(award, i) in awards" :key="i" class="bg-slate-50 border border-slate-100 p-6 rounded-2xl hover:border-black/5 transition-colors group">
-               <div class="w-10 h-10 rounded-full bg-slate-900 flex items-center justify-center text-white shadow-lg mb-4 group-hover:scale-110 transition-transform">
+               <div class="w-10 h-10 rounded-full bg-slate-50 border border-slate-100 flex items-center justify-center text-prime shadow-sm mb-4 group-hover:scale-110 transition-transform">
                   <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
                </div>
                <h4 class="text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1">{{ award.year }} — {{ award.organization }}</h4>
@@ -169,7 +169,7 @@
        >
          <div v-if="activeItem" class="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6" role="dialog">
             <!-- Backdrop -->
-            <div class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity" @click="closeDetail"></div>
+            <div class="absolute inset-0 bg-slate-900/40 backdrop-blur-sm transition-opacity" @click="closeDetail"></div>
 
             <!-- Modal Panel -->
             <div class="relative bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-hidden flex flex-col">
@@ -209,17 +209,17 @@
                         
                         <h4 class="text-sm font-bold uppercase tracking-widest text-slate-900 mb-3">Medal Tally</h4>
                         <div class="flex gap-4">
-                           <div class="bg-yellow-50 px-4 py-2 rounded-lg border border-yellow-100 text-center">
-                              <span class="block text-xl font-bold text-yellow-600">{{ activeItem.medals.gold }}</span>
-                              <span class="text-[10px] uppercase text-yellow-600/60">Gold</span>
+                           <div class="bg-slate-50 px-4 py-2 rounded-lg border border-slate-100 text-center">
+                              <span class="block text-xl font-bold text-prime">{{ activeItem.medals.gold }}</span>
+                              <span class="text-[10px] uppercase text-slate-500">Gold</span>
                            </div>
                            <div class="bg-slate-50 px-4 py-2 rounded-lg border border-slate-100 text-center">
                               <span class="block text-xl font-bold text-slate-600">{{ activeItem.medals.silver }}</span>
                               <span class="text-[10px] uppercase text-slate-400">Silver</span>
                            </div>
-                           <div class="bg-orange-50 px-4 py-2 rounded-lg border border-orange-100 text-center">
-                              <span class="block text-xl font-bold text-orange-700">{{ activeItem.medals.bronze }}</span>
-                              <span class="text-[10px] uppercase text-orange-700/60">Bronze</span>
+                           <div class="bg-slate-50 px-4 py-2 rounded-lg border border-slate-100 text-center">
+                              <span class="block text-xl font-bold text-slate-700">{{ activeItem.medals.bronze }}</span>
+                              <span class="text-[10px] uppercase text-slate-500">Bronze</span>
                            </div>
                         </div>
                      </div>
@@ -251,7 +251,7 @@ const { competitions, outstandingStudents: students, getAwards } = useCms()
 // Awards is static sync data now
 const awards = ref(getAwards())
 
-const activeItem = ref(null)
+const activeItem = ref<any>(null)
 const activeType = ref('')
 
 const openDetail = (item: any, type: string) => {

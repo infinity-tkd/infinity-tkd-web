@@ -18,20 +18,20 @@
         
         <!-- Badge -->
         <div class="hero-reveal overflow-hidden mb-8 flex justify-center">
-          <span class="inline-flex items-center py-2 px-6 border border-white/20 rounded-full bg-white/5 backdrop-blur-md text-white text-xs md:text-sm font-bold tracking-[0.3em] uppercase">
-            <span class="w-2 h-2 rounded-full bg-accent mr-3 animate-pulse"></span>
+          <span class="inline-flex items-center py-2 px-6 border border-white/20 rounded-full bg-prime/30 backdrop-blur-md text-white text-xs md:text-sm font-bold tracking-[0.3em] uppercase shadow-[0_0_15px_rgba(19,25,80,0.5)]">
+            <span class="w-2 h-2 rounded-full bg-accent mr-3 animate-pulse shadow-[0_0_10px_#3B82F6]"></span>
             The Next Evolution of Taekwondo
           </span>
         </div>
 
         <!-- Title -->
-        <h1 class="hero-reveal text-6xl md:text-8xl lg:text-9xl font-black text-white leading-none mb-8 tracking-tighter mix-blend-overlay">
+        <h1 class="hero-reveal text-6xl md:text-8xl lg:text-9xl font-black text-white leading-none mb-8 tracking-tighter drop-shadow-2xl">
           INFINITY
-          <span class="block text-stroke-white text-transparent opacity-80">TAEKWONDO</span>
+          <span class="block text-transparent bg-clip-text bg-gradient-to-b from-white to-white/60">TAEKWONDO</span>
         </h1>
 
         <!-- Subtitle -->
-        <p class="hero-reveal text-lg md:text-2xl text-gray-300/90 mb-12 leading-relaxed max-w-2xl mx-auto font-light tracking-wide">
+        <p class="hero-reveal text-lg md:text-2xl text-gray-300 mb-12 leading-relaxed max-w-2xl mx-auto font-light tracking-wide">
           {{ subtitle }}
         </p>
 
@@ -39,7 +39,7 @@
         <div class="hero-reveal flex flex-col sm:flex-row gap-6 justify-center items-center">
           <NuxtLink 
             :to="ctaLink" 
-            class="group relative px-10 py-5 bg-white text-dark rounded-full overflow-hidden font-bold uppercase tracking-widest hover:scale-105 transition-transform duration-300"
+            class="group relative px-10 py-5 bg-white text-prime rounded-full overflow-hidden font-bold uppercase tracking-widest hover:scale-105 transition-all duration-500 shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-[0_0_30px_rgba(59,130,246,0.6)]"
           >
             <span class="relative z-10 flex items-center gap-2">
               {{ ctaText }}
@@ -49,9 +49,9 @@
           
           <NuxtLink 
             to="/about"
-            class="group flex items-center gap-3 text-white px-8 py-5 font-bold uppercase tracking-widest hover:text-accent transition-colors"
+            class="group flex items-center gap-3 text-white px-8 py-5 font-bold uppercase tracking-widest hover:text-accent transition-all duration-300"
           >
-            <span class="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center group-hover:border-accent transition-colors">
+            <span class="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center group-hover:border-accent group-hover:shadow-[0_0_15px_#3B82F6] transition-all duration-300">
                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
             </span>
             Watch Film

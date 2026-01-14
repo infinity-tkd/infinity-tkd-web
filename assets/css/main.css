@@ -2,6 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Custom Scrollbar for Infinity Theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8FAFC; /* silver/white */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #131950; /* prime */
+  border-radius: 5px;
+  border: 2px solid #F8FAFC;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B82F6; /* accent */
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #131950 #F8FAFC;
+}
+
 body {
   @apply bg-white text-black font-sans antialiased;
 }

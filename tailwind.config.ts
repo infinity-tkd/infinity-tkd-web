@@ -12,11 +12,10 @@ export default <Config>{
     theme: {
         extend: {
             colors: {
-                prime: '#101438',    // Deep Navy Blue
-                accent: '#E31C25',   // Vibrant Red (Traditional TKD color)
-                gold: '#C5A059',     // Premium Gold
-                silver: '#E5E7EB',   // Cool Silver
-                dark: '#050505',     // Rich Black
+                prime: '#131950',    // Infinity Dark Blue (Main Brand)
+                accent: '#3B82F6',   // Bright Blue (For Gradients/Fades - No Red/Gold)
+                dark: '#020617',     // Rich Black (Slate-950)
+                silver: '#F8FAFC',   // Slate-50 (White alternative)
             },
             fontFamily: {
                 sans: ['Outfit', 'Roboto', 'sans-serif'],
